@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "TO-DO App",
+    "subtitle": "Manage your tasks"
+  },
+  "stats": {
+    "total": "Total tasks",
+    "active": "Active",
+    "completed": "Completed"
+  },
+  "input": {
+    "newTask": {
+      "placeholder": "Enter a new task..."
+    },
+    "newDesc": {
+      "placeholder": "Enter details (optional)..."
+    }
+  },
+  "buttons": {
+    "add": "Add"
+  },
+  "filters": {
+    "all": "All",
+    "active": "Active",
+    "completed": "Completed"
+  },
+  "empty": {
+    "active": "No active tasks!",
+    "completed": "No completed tasks",
+    "none": "No tasks. Please add a new task."
+  },
+  "edit": {
+    "title": {
+      "placeholder": "Task title"
+    },
+    "desc": {
+      "placeholder": "Details (optional)"
+    }
+  },
+  "footer": {
+    "message": "Manage tasks and boost your productivity!"
+  },
+  "badge": {
+    "completed": "Completed",
+    "active": "Active"
+  },
+  "header": {
+    "lang": {
+      "label": "Language"
+    }
+  }
+}

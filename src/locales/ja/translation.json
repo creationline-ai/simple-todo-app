@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "TO-DO アプリ",
+    "subtitle": "Todoアプリ管理"
+  },
+  "stats": {
+    "total": "総タスク数",
+    "active": "未完了",
+    "completed": "完了済み"
+  },
+  "input": {
+    "newTask": {
+      "placeholder": "新しいタスクを入力してください..."
+    },
+    "newDesc": {
+      "placeholder": "詳細を入力してください（任意）..."
+    }
+  },
+  "buttons": {
+    "add": "追加"
+  },
+  "filters": {
+    "all": "全て",
+    "active": "未完了",
+    "completed": "完了済み"
+  },
+  "empty": {
+    "active": "未完了のタスクはありません！",
+    "completed": "完了済みのタスクはありません",
+    "none": "タスクがありません。新しいタスクを追加してください。"
+  },
+  "edit": {
+    "title": {
+      "placeholder": "タスクタイトル"
+    },
+    "desc": {
+      "placeholder": "詳細（任意）"
+    }
+  },
+  "footer": {
+    "message": "タスクを管理して生産性を向上させましょう！"
+  },
+  "badge": {
+    "completed": "完了済み",
+    "active": "未完了"
+  },
+  "header": {
+    "lang": {
+      "label": "言語"
+    }
+  }
+}

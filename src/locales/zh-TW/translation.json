@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "待辦事項 應用程式",
+    "subtitle": "管理你的任務"
+  },
+  "stats": {
+    "total": "總任務數",
+    "active": "未完成",
+    "completed": "已完成"
+  },
+  "input": {
+    "newTask": {
+      "placeholder": "輸入新任務..."
+    },
+    "newDesc": {
+      "placeholder": "輸入詳細（可選）..."
+    }
+  },
+  "buttons": {
+    "add": "新增"
+  },
+  "filters": {
+    "all": "全部",
+    "active": "未完成",
+    "completed": "已完成"
+  },
+  "empty": {
+    "active": "沒有未完成的任務！",
+    "completed": "沒有已完成的任務",
+    "none": "沒有任務，請新增一個任務。"
+  },
+  "edit": {
+    "title": {
+      "placeholder": "任務標題"
+    },
+    "desc": {
+      "placeholder": "詳細（可選）"
+    }
+  },
+  "footer": {
+    "message": "管理任務，提升你的生產力！"
+  },
+  "badge": {
+    "completed": "已完成",
+    "active": "未完成"
+  },
+  "header": {
+    "lang": {
+      "label": "語言"
+    }
+  }
+}
